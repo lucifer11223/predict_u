@@ -1,0 +1,33 @@
+{
+  id: "22BCS1034",          // registration number (MANUAL)
+
+  name: "Ananya",
+
+  core: {
+    gender: "F",            // M | F
+    religion: "H",          // H | M
+    hosteler: "Y",          // Y | N
+    lateral: "N",           // Y | N
+    glasses: "N"            // Y | N
+  },
+
+  academics: {
+    cgpa9plus: "Y",         // Y | N
+    backlog: "N"            // Y | N
+  },
+
+  appearance: {
+    height: ">",            // T | > | < | S
+    beautiful: "Y"          // Y | N (public perception)
+  },
+
+  location: {
+    city: "Patna",          // "" if unknown
+    nearMarket: "Y"         // Y | N
+  },
+
+  misc: [
+    "Received a drawing from a classmate",
+    "Has gf in IoT"
+  ]
+}
